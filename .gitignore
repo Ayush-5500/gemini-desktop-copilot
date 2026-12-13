@@ -1,0 +1,9 @@
+# Your API key lives here: never upload it
+config.json
+# Logs, Python cache and build output
+*.log
+__pycache__/
+build/
+dist/
+*.spec
+*.exe

@@ -1,0 +1,6 @@
+{
+  "api_key": "",
+  "model": "gemini-flash-lite-latest",
+  "mode": "vision",
+  "always_on_top": true
+}
